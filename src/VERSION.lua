@@ -6,7 +6,7 @@ local hasFetchedLatestVersion = false
 
 
 -- SHARED
-VERSION.appVersion = "v3.5.0"
+VERSION.appVersion = "v3.5.1"
 VERSION.latestVersion = nil :: string?
 
 

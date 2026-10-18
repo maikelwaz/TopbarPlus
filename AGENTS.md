@@ -1,0 +1,2 @@
+- Selalu rebase commit custom kita ke atas `upstream/main` (jangan pernah merge upstream ke `main`) supaya custom selalu di commit terakhir.
+- Naikkan versi kita sedikit di atas upstream (patch +1, mis. upstream `3.5.0` → kita `3.5.1`) di `pesde.toml`, `wally.toml`, dan `src/VERSION.lua`.
